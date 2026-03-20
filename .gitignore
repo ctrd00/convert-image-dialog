@@ -1,0 +1,29 @@
+# Build output
+build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+
+# macOS
+.DS_Store
+
+# Qt Creator
+*.pro.user
+CMakeLists.txt.user
+
+# CLion / JetBrains
+.idea/
+
+# VS Code
+.vscode/
+
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+*.app
